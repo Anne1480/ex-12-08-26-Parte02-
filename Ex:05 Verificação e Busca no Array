@@ -1,0 +1,13 @@
+php
+$codigos = [102, 305, 404, 500, 200];
+$busca = 404;
+
+if(in_array($busca, $codigos)){
+    $indice = array_search($busca, $codigos);
+    echo "Sucesso! O Codigo {$busca} foi encontrado na posição {$indice} do array . \n";
+    
+}else{
+    echo "O codigo {$busca} nao foi encontrado no array . \n";
+    
+    
+}
